@@ -1,0 +1,25 @@
+# Image licenses
+
+Icons used from Icons8 (https://icons8.com), under the Free License with Attribution.
+- src/img/card-amex.png — "Amex" icon — https://icons8.com/icon/So6jK8i6jddZ/american-express
+- src/img/card-diners.png — "Diners Club" icon — https://icons8.com/icon/20796/diners-club
+- src/img/card-discover.png — "Discover" icon — https://icons8.com/icon/20798/discover-card
+- src/img/card-jcb.png — "JCB" icon — https://icons8.com/icon/HGkrzSaKg4bI/jcb
+- src/img/card-mir.png — "MIR" icon — https://icons8.com/icon/Slz3MCvA7kOv/mir
+- src/img/card-visa.png — "Visa" icon — https://icons8.com/icon/13608/visa
+
+Icons have been slightly modified (e.g. cropped whitespace, resized).
+
+License: https://icons8.com/license
+
+---
+
+Icons used from IconScout (https://iconscout.com), under the Free License with Attribution:
+- src/img/card-mastercard.png — "Mastercard" icon — https://iconscout.com/icons/mastercard
+  Icon by Dalpat Prajapati (https://iconscout.com/contributors/dalpattapaniya) on IconScout
+
+Icons have been slightly modified (e.g. cropped whitespace, resized).
+
+Attribution: "Mastercard icon by Dalpat Prajapati on IconScout (https://iconscout.com)"
+
+
